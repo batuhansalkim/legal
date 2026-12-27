@@ -100,7 +100,7 @@
     <span class="brand-name">DreamSound</span>
   </div>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: December 2026</p>
+  <p class="updated">Last updated: 27 December 2026</p>
 
   <div class="highlight-box">
     <p>DreamSound is built on a simple principle: your sleep is private. We do not sell your data, show you ads, or build profiles about you.</p>
@@ -121,18 +121,20 @@
   <h2>1b. Anonymous Usage Analytics</h2>
   <p>We collect limited, anonymous analytics to understand how the app is used and improve it. This data includes:</p>
   <ul>
-    <li>Which sounds are played most frequently (no user identity attached)</li>
+    <li>Which sounds are played, how often, and total listening time (no user identity attached)</li>
+    <li>How many times the app is opened and total time spent in it</li>
     <li>Screens viewed and paywall/purchase funnel events (e.g., plan selected, purchase completed)</li>
     <li>Feature usage statistics (e.g., timer usage, mixer usage)</li>
     <li>Device type and operating system version (non-identifiable)</li>
   </ul>
-  <p>This data is tied only to a random, anonymous identifier generated on your device — never to your name, email or Apple ID — and is not used for advertising or tracking. Analytics are processed by <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog</a> (servers in the United States).</p>
+  <p>This data is tied only to a random, anonymous identifier generated on your device — never to your name, email or Apple ID — and is not used for advertising or tracking. From version 1.0.1, these totals are stored by <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat</a> (servers in the United States). Version 1.0 sends usage events to <a href="https://posthog.com/privacy" target="_blank" rel="noopener">PostHog</a> (servers in the United States).</p>
 
-  <h2>2. Analytics Provider (PostHog)</h2>
-  <p>DreamSound uses PostHog to collect the anonymous usage events described in section 1b. Regarding this data:</p>
+  <h2>2. Analytics Providers (RevenueCat, and PostHog in version 1.0)</h2>
+  <p>From version 1.0.1, DreamSound stores the anonymous usage totals described in section 1b with RevenueCat, the same provider that manages subscriptions. PostHog was removed from the app in version 1.0.1; version 1.0 still uses it until you update. Regarding this data:</p>
   <ul>
     <li>Events are linked to a random identifier created on your device, not to your identity.</li>
     <li>We do not use analytics data for advertising, and we do not share it with data brokers.</li>
+    <li>RevenueCat's privacy policy is available at <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</li>
     <li>PostHog's privacy policy is available at <a href="https://posthog.com/privacy" target="_blank" rel="noopener">posthog.com/privacy</a>.</li>
   </ul>
 
@@ -198,8 +200,8 @@
 
   <h2>10. Third-Party Services Summary</h2>
   <ul>
-    <li><strong>RevenueCat</strong> — Subscription management. Anonymous purchase verification only.</li>
-    <li><strong>PostHog</strong> — Anonymous usage analytics. Not used for advertising or tracking.</li>
+    <li><strong>RevenueCat</strong> — Subscription management and, from version 1.0.1, anonymous usage totals. Not used for advertising or tracking.</li>
+    <li><strong>PostHog</strong> — Anonymous usage analytics in version 1.0 only. Not used for advertising or tracking.</li>
     <li><strong>Apple App Store</strong> — Payment processing. Governed by Apple's privacy policy.</li>
   </ul>
   <p>We do not integrate with Facebook, Google Analytics, or any advertising SDK.</p>
